@@ -1,6 +1,6 @@
 # Dofucks
 
-After all these years, Dofucks returns. I'm kaycert and I've fought to revive this project. Based on [DofucksReborn](https://github.com/jomisoac/DofucksReborn), published by jomisoac. The original MIT license is preserved. If you want to keep supporting me, you can donate via PayPal. [Español](README.es.md)
+After all these years, Dofucks returns. I'm kaycert and I've fought to revive this project. Based on [DofucksReborn](https://github.com/jomisoac/DofucksReborn), published by jomisoac. The original MIT license is preserved. Your support helps me keep working on the project. If you'd like to contribute, you can donate via [PayPal](https://paypal.me/KaycertDev). Thank you for helping keep Dofucks alive! [Español](README.es.md)
 
 **Using this tool may get you banned from the game. I am not responsible for any account that gets banned. You should not use this tool on your main account. Please respect the game and the other players.**
 
@@ -21,6 +21,8 @@ This tool provides access to the official client but **no single source is hoste
 [Click here for a video preview](https://puu.sh/xrkpw/d11827d3c3.mp4)
 
 # Install & run
+
+Download and extract the repository, or clone it. Open a terminal in the folder containing `package.json`.
 
 Use Node.js 22.12 or newer to install the locked dependencies and build the renderer.
 

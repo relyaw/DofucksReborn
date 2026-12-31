@@ -3,11 +3,11 @@
 Después de tantos años, revive Dofucks. Soy kaycert y he luchado para revivir este proyecto.
 Basado en [DofucksReborn](https://github.com/jomisoac/DofucksReborn), publicado por jomisoac. Se conserva la licencia MIT.
 
-Si quieren seguir apoyándome, pueden donar por PayPal.
+Tu apoyo me ayuda a seguir trabajando en el proyecto. Si quieres contribuir, puedes donar por [PayPal](https://paypal.me/KaycertDev). ¡Gracias por ayudar a mantener vivo Dofucks!
 
 [English](README.md)
 
-`**El uso de esta herramienta podría conllevar un baneo en el juego. No me hago responsable de ninguna cuenta que resulte baneada. No deberías utilizar esta herramienta en tu cuenta principal. Por favor, respeta el juego y a los demás jugadores.**
+**El uso de esta herramienta podría conllevar un baneo en el juego. No me hago responsable de ninguna cuenta que resulte baneada. No deberías utilizar esta herramienta en tu cuenta principal. Por favor, respeta el juego y a los demás jugadores.**
 
 Esta herramienta proporciona acceso al cliente oficial, pero **aquí no se aloja ningún archivo fuente**.
 
@@ -22,6 +22,8 @@ Esta herramienta proporciona acceso al cliente oficial, pero **aquí no se aloja
 [Haz clic aquí para ver una vista previa en vídeo](https://puu.sh/xrkpw/d11827d3c3.mp4)
 
 # Instalación y ejecución
+
+Descarga y descomprime el repositorio, o clónalo. Abre una terminal en la carpeta que contiene `package.json`.
 
 Utiliza Node.js 22.12 o una versión superior para instalar las dependencias fijadas y compilar el renderizador.
 
@@ -42,6 +44,7 @@ He desarrollado esta herramienta durante un año en mi tiempo libre. Le he dedic
 # Contacto
 
 Puedes contactarme en Discord: [kaycert](https://discord.com/users/551657353293070346).
+
 
 # Arquitectura
 
