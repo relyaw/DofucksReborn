@@ -1,0 +1,3255 @@
+{
+  "1": {
+    "name": "Zombi",
+    "description": "Utiliza solo un punto de movimiento en cada turno.",
+    "category": 1,
+    "rule": "oneMP",
+    "strategy": "Gasta un solo PM por turno."
+  },
+  "2": {
+    "name": "Estatua",
+    "description": "Acaba tu turno en la misma casilla donde lo empezaste, hasta que acabe el combate.",
+    "category": 1,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "3": {
+    "name": "Elegido Voluntario",
+    "description": "Debes matar a %1 en primer lugar.",
+    "category": 1,
+    "rule": "contract",
+    "strategy": "Identifica la marca por su ID. El personaje y el héroe solo atacan al elegido hasta confirmar su muerte."
+  },
+  "4": {
+    "name": "Aplazamiento",
+    "description": "%1 debe morir en último lugar.",
+    "category": 1,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "5": {
+    "name": "Ahorrador",
+    "description": "Durante el tiempo que dure el combate, cada personaje solo debe utilizar la misma acción una única vez.",
+    "category": 1,
+    "rule": "onceFight",
+    "strategy": "Evita repetir un hechizo del personaje en toda la pelea."
+  },
+  "6": {
+    "name": "Versátil",
+    "description": "Durante su turno, cada jugador solo puede utilizar una vez la misma acción.",
+    "category": 1,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "8": {
+    "name": "Nómada",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 1,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "9": {
+    "name": "Bárbaro",
+    "description": "Acabar con todos los monstruos usando un arma.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Debilita a distancia y reserva un ataque de arma para cada remate."
+  },
+  "10": {
+    "name": "Cruel",
+    "description": "Debes matar a los adversarios en orden creciente de nivel.",
+    "category": 1,
+    "rule": "lowFirst",
+    "strategy": "Empieza por los enemigos de nivel más bajo. Revisa las áreas antes de lanzar."
+  },
+  "11": {
+    "name": "Místico",
+    "description": "Durante el tiempo que dure el combate, utiliza solamente hechizos.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Usa hechizos y evita los ataques con arma."
+  },
+  "14": {
+    "name": "Casino Real",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Ruleta cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Ruleta al estar disponible, aunque esté fuera de la selección. Se lanza sobre el propio personaje.",
+    "required": {
+      "name": "Ruleta",
+      "ids": [
+        6979,
+        7449
+      ],
+      "target": "self"
+    }
+  },
+  "17": {
+    "name": "Intocable",
+    "description": "No perder puntos de vida o puntos de escudo en cuerpo a cuerpo durante todo el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Mantén distancia y evita acabar junto a un enemigo o su invocación."
+  },
+  "18": {
+    "name": "Incurable",
+    "description": "No realizar curas durante todo el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Desactiva curas, robos de vida y aliados que curen automáticamente."
+  },
+  "19": {
+    "name": "Manos limpias",
+    "description": "Acaba con los monstruos sin ocasionarles daños directos durante lo que dure el combate. Puedes utilizar trampas, glifos, venenos, daños ocasionados por desplazamiento, reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "20": {
+    "name": "Elemental",
+    "description": "Utiliza el mismo elemento de ataque durante todo el combate.",
+    "category": 1,
+    "rule": "elemental",
+    "strategy": "El héroe pasa. Con Impetuoso intenta gastar los PA en zonas vacías. El principal conserva sus hechizos seleccionados."
+  },
+  "21": {
+    "name": "¡Circulen!",
+    "description": "No intentar retirar PM a los adversarios durante todo el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Evita hechizos con retirada de PM, incluso si también hacen daño."
+  },
+  "22": {
+    "name": "El tiempo pasa",
+    "description": "No intentar retirar PA a los adversarios durante todo el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Excluye ataques e invocaciones que puedan retirar PA."
+  },
+  "23": {
+    "name": "Perdido de vista",
+    "description": "No intentar retirar alcance a los adversarios durante todo el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Evita efectos de reducción de alcance."
+  },
+  "25": {
+    "name": "Ordenado",
+    "description": "Acaba con los adversarios en orden descendente de nivel.",
+    "category": 1,
+    "rule": "highFirst",
+    "strategy": "Remata de mayor a menor nivel y evita bajas accidentales en zona."
+  },
+  "28": {
+    "name": "Ni pías ni sumisas",
+    "description": "Los personajes de sexo masculino deben dejar que los de sexo femenino acaben con los adversarios. Válido durante todo el combate.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Deja los remates a los personajes femeninos."
+  },
+  "29": {
+    "name": "Ní píos ni sumisos",
+    "description": "Los personajes de sexo femenino deben dejar que los de sexo masculino acaben con los adversarios. Válido durante todo el combate.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Deja los remates a los personajes masculinos."
+  },
+  "30": {
+    "name": "Los pequeños antes",
+    "description": "El personaje de menor nivel debe acabar con todos los adversarios.",
+    "category": 1,
+    "rule": "lowest",
+    "strategy": "Reserva los remates al personaje de menor nivel."
+  },
+  "31": {
+    "name": "Focalización",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de atacar a otro adversario.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": "focus",
+    "strategy": "Concentra los golpes del equipo en un enemigo hasta que caiga."
+  },
+  "32": {
+    "name": "Elitista",
+    "description": "Todos los ataques deben ir dirigidos a %1 hasta que muera.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": "marked",
+    "strategy": "Ataca solo al objetivo indicado mientras siga vivo."
+  },
+  "33": {
+    "name": "Superviviente",
+    "description": "Ningún aliado debe morir.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Protege al aliado más herido y evita exponerlo al final del turno."
+  },
+  "34": {
+    "name": "Imprevisible",
+    "description": "Todos los ataques deben ir dirigidos a un mismo objetivo que se designa en cada turno de un personaje.",
+    "category": 1,
+    "rule": "marked",
+    "strategy": "Comprueba el objetivo asignado en cada turno y evita dañar otros enemigos."
+  },
+  "35": {
+    "name": "Asesino a sueldo",
+    "description": "Los adversarios deben morir en el orden indicado. Cuando muera el objetivo indicado, se señalará el quien debe ser el siguiente en morir.",
+    "category": 1,
+    "rule": "contract",
+    "strategy": "Ataca exclusivamente al enemigo marcado. Evita daños colaterales y espera la siguiente marca tras cada baja."
+  },
+  "36": {
+    "name": "Audaz",
+    "description": "Acaba tu turno en una de las casillas pegadas a las de uno de tus adversarios.",
+    "category": 1,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "37": {
+    "name": "Pegajoso",
+    "description": "Acaba tu turno en una de las casillas pegadas a las de uno de tus aliados.",
+    "category": 1,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "38": {
+    "name": "Blitzkrieg",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "39": {
+    "name": "Anacoreta",
+    "description": "No termines nunca tu turno en una casilla adyacente a la de uno de tus aliados.",
+    "category": 1,
+    "rule": "farAlly",
+    "strategy": "Intenta terminar separado de los aliados."
+  },
+  "40": {
+    "name": "Pusilánime",
+    "description": "No termines nunca tu turno en una casilla adyacente a la de uno de tus adversarios.",
+    "category": 1,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "41": {
+    "name": "Impetuoso",
+    "description": "Utiliza todos tus puntos de acción antes de acabar tu turno.",
+    "category": 1,
+    "rule": "allAP",
+    "strategy": "Busca gastar los PA exactos con ataques y mejoras propias seleccionadas. Recalcula después de cada lanzamiento."
+  },
+  "42": {
+    "name": "El dos por uno",
+    "description": "Cuando un personaje mata a un adversario, tiene que matar obligatoriamente a un (y solo a un) segundo adversario durante su turno. (Las invocaciones de los adversarios no cuentan)",
+    "category": 1,
+    "rule": null,
+    "strategy": "Prepara dos bajas por turno o evita rematar. No cuentes invocaciones."
+  },
+  "43": {
+    "name": "Abnegación",
+    "description": "Nadie puede recibir curas durante su turno.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Evita curarte en tu propio turno, incluido el robo de vida."
+  },
+  "44": {
+    "name": "Reparto",
+    "description": "Cada personaje debe matar al menos a un adversario (que no sea una invocación) durante el combate.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Asigna una baja a cada personaje antes de rematar enemigos adicionales."
+  },
+  "45": {
+    "name": "Duelo",
+    "description": "Cuando un personaje ataca a un adversario, ningún otro personaje debe atacar a ese mismo adversario durante todo el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Asigna cada enemigo a un único atacante y evita áreas compartidas."
+  },
+  "46": {
+    "name": "Cada uno con su monstruo",
+    "description": "Cada personaje debe matar al menos a un adversario (que no sea una invocación) durante el combate. Cuando un personaje ataca a un adversario, ningún otro personaje puede atacar a ese mismo adversario durante el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Reparte un rival distinto por personaje y deja que cada uno remate el suyo."
+  },
+  "47": {
+    "name": "Contaminación",
+    "description": "Cuando un aliado pierde puntos de vida o de escudo, dispones de 5 turnos para rematar a tu aliado.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Vigila desde qué turno recibió daño cada aliado. Requiere decisión manual."
+  },
+  "52": {
+    "name": "Jalató Real (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "53": {
+    "name": "Jalamut Real (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "54": {
+    "name": "Morsagüino Real (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "55": {
+    "name": "Ben el Ripata (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "56": {
+    "name": "Obsidiantre (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "57": {
+    "name": "Tengu Gélifux (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 14 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 14 turnos o menos."
+  },
+  "58": {
+    "name": "Fuji Gélifux Nodriza (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 20 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 20 turnos o menos."
+  },
+  "59": {
+    "name": "Cil (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 14 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 14 turnos o menos."
+  },
+  "60": {
+    "name": "Tejossus (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 18 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 18 turnos o menos."
+  },
+  "61": {
+    "name": "Golosotrón Real (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 16 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 16 turnos o menos."
+  },
+  "62": {
+    "name": "Esmígol (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 27 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 27 turnos o menos."
+  },
+  "63": {
+    "name": "Coralador Magistral (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "64": {
+    "name": "Gurlo el Terrible (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "65": {
+    "name": "Silf el Rasgabola Mayor (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "66": {
+    "name": "Tynril Atónito (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "67": {
+    "name": "Kimbo (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "68": {
+    "name": "Kralamar Gigante (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 40 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 40 turnos o menos."
+  },
+  "73": {
+    "name": "Ugah (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 14 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 14 turnos o menos."
+  },
+  "74": {
+    "name": "Bworker (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 14 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 14 turnos o menos."
+  },
+  "75": {
+    "name": "Sfinter Cell (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "76": {
+    "name": "Roble Blando (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "77": {
+    "name": "Minotot (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "78": {
+    "name": "Blop Multicolor Real (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "79": {
+    "name": "Skonk (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 25 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 25 turnos o menos."
+  },
+  "80": {
+    "name": "Cocabulia (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "81": {
+    "name": "Tofu Real (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "82": {
+    "name": "Minotauroro (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "83": {
+    "name": "Moon (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "84": {
+    "name": "Dragocerdo (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "85": {
+    "name": "Trankitronko (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "86": {
+    "name": "Maxilubo (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "87": {
+    "name": "Rata Negra (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "88": {
+    "name": "Rata Blanca (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "89": {
+    "name": "Maestro Cuerbok (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "90": {
+    "name": "Cofrerrero (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "91": {
+    "name": "Bworka (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "92": {
+    "name": "Kwoknan (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "93": {
+    "name": "Blop Coco Real (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "94": {
+    "name": "Blop Guinda Real (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "95": {
+    "name": "Blop Índigo Real (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "96": {
+    "name": "Blop Reineta Real (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "97": {
+    "name": "Kaníbola Daldrrak (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "98": {
+    "name": "Crujidor Legendario (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "99": {
+    "name": "Nelwynn (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "101": {
+    "name": "Abráknido Ancestral (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "103": {
+    "name": "Girasol Hambriento (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "104": {
+    "name": "Mob Lasponja (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "105": {
+    "name": "Escarajefe Dorado (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "106": {
+    "name": "Batofu (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "107": {
+    "name": "Boostacho (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "108": {
+    "name": "Chafer Rōnin (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "109": {
+    "name": "Shin Larva (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "110": {
+    "name": "Wey Wabbit (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "111": {
+    "name": "Gelatina Real de Menta (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "112": {
+    "name": "Gelatina Real de Fresa (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "113": {
+    "name": "Gelatina Real de Limón (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "114": {
+    "name": "Gelatina Real Azul (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "116": {
+    "name": "Girasol Hambriento (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "118": {
+    "name": "Girasol Hambriento (primera posición)",
+    "description": "Matar al monstruo Girasol Hambriento en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "119": {
+    "name": "Mob Lasponja (anacoreta)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "farAlly",
+    "strategy": "Intenta terminar separado de los aliados."
+  },
+  "120": {
+    "name": "Mob Lasponja (versátil)",
+    "description": "Durante su turno, cada jugador solo puede realizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "121": {
+    "name": "Jalató Real (pusilánime)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "122": {
+    "name": "Jalató Real (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "123": {
+    "name": "Escarajefe Dorado (zombi)",
+    "description": "Utilizar solo un punto de movimiento en cada turno.",
+    "category": 3,
+    "rule": "oneMP",
+    "strategy": "Gasta un solo PM por turno."
+  },
+  "124": {
+    "name": "Escarajefe Dorado (manos limpias)",
+    "description": "Acabar con todos los monstruos sin ocasionarles daños directos durante todo el combate. Pueden utilizarse trampas, glifos, venenos, daños ocasionados por desplazamiento y reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "125": {
+    "name": "Batofu (sin prisas)",
+    "description": "Conserva siempre como mínimo 1 PM disponible en cada turno.",
+    "category": 3,
+    "rule": "saveMP",
+    "strategy": "Conserva un PM al buscar recorridos."
+  },
+  "126": {
+    "name": "Batofu (versátil)",
+    "description": "Durante su turno, cada jugador solo puede realizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "127": {
+    "name": "Boostacho (anacoreta)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "farAlly",
+    "strategy": "Intenta terminar separado de los aliados."
+  },
+  "128": {
+    "name": "Boostacho (última posición)",
+    "description": "Matar al monstruo Boostacho en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "129": {
+    "name": "Chafer Rōnin (nómada)",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 3,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "130": {
+    "name": "Chafer Rōnin (primera posición)",
+    "description": "Matar al monstruo Chafer Rōnin en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "131": {
+    "name": "Bworka (anacoreta)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "farAlly",
+    "strategy": "Intenta terminar separado de los aliados."
+  },
+  "132": {
+    "name": "Bworka (primera posición)",
+    "description": "Matar al monstruo Bworka en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "133": {
+    "name": "Cofrerrero (nómada)",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 3,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "134": {
+    "name": "Cofrerrero (primera posición)",
+    "description": "Matar al monstruo Cofrerrero en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "135": {
+    "name": "Shin Larva (pusilánime)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "136": {
+    "name": "Shin Larva (versátil)",
+    "description": "Durante su turno, cada jugador solo puede realizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "137": {
+    "name": "Coralador Magistral (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "138": {
+    "name": "Coralador Magistral (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "139": {
+    "name": "Kwoknan (zombi)",
+    "description": "Utilizar solo un punto de movimiento en cada turno.",
+    "category": 3,
+    "rule": "oneMP",
+    "strategy": "Gasta un solo PM por turno."
+  },
+  "140": {
+    "name": "Kwoknan (manos limpias)",
+    "description": "Acabar con todos los monstruos sin ocasionarles daños directos durante todo el combate. Pueden utilizarse trampas, glifos, venenos, daños ocasionados por desplazamiento y reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "143": {
+    "name": "Wey Wabbit (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "144": {
+    "name": "Wey Wabbit (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "145": {
+    "name": "Kaníbola Daldrrak (zombi)",
+    "description": "Utilizar solo un punto de movimiento en cada turno.",
+    "category": 3,
+    "rule": "oneMP",
+    "strategy": "Gasta un solo PM por turno."
+  },
+  "146": {
+    "name": "Kaníbola Daldrrak (primera posición)",
+    "description": "Matar al monstruo Kaníbola Daldrrak en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "147": {
+    "name": "Blop Coco Real (duelo)",
+    "description": "Cuando un personaje ataca a un adversario, ningún otro personaje debe atacar a ese mismo adversario durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Asigna cada enemigo a un único atacante y evita áreas compartidas."
+  },
+  "148": {
+    "name": "Blop Coco Real (pusilánime)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "149": {
+    "name": "Blop Guinda Real (duelo)",
+    "description": "Cuando un personaje ataca a un adversario, ningún otro personaje debe atacar a ese mismo adversario durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Asigna cada enemigo a un único atacante y evita áreas compartidas."
+  },
+  "150": {
+    "name": "Blop Guinda Real (pusilánime)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "151": {
+    "name": "Blop Índigo Real (duelo)",
+    "description": "Cuando un personaje ataca a un adversario, ningún otro personaje debe atacar a ese mismo adversario durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Asigna cada enemigo a un único atacante y evita áreas compartidas."
+  },
+  "152": {
+    "name": "Blop Índigo Real (pusilánime)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "153": {
+    "name": "Blop Reineta Real (duelo)",
+    "description": "Cuando un personaje ataca a un adversario, ningún otro personaje debe atacar a ese mismo adversario durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Asigna cada enemigo a un único atacante y evita áreas compartidas."
+  },
+  "154": {
+    "name": "Blop Reineta Real (pusilánime)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "155": {
+    "name": "Nelwynn (última posición)",
+    "description": "Matar al monstruo Nelwynn en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "156": {
+    "name": "Nelwynn (anacoreta)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "farAlly",
+    "strategy": "Intenta terminar separado de los aliados."
+  },
+  "157": {
+    "name": "Gurlo el Terrible (primera posición)",
+    "description": "Matar al monstruo Gurlo el Terrible en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "158": {
+    "name": "Gurlo el Terrible (ahorrador)",
+    "description": "Todos los personajes solo pueden realizar una vez la misma acción durante todo el combate.",
+    "category": 3,
+    "rule": "onceFight",
+    "strategy": "Evita repetir un hechizo del personaje en toda la pelea."
+  },
+  "159": {
+    "name": "Crujidor Legendario (pusilánime)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "160": {
+    "name": "Crujidor Legendario (primera posición)",
+    "description": "Matar al monstruo Crujidor Legendario en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "161": {
+    "name": "Gelatina Real de Menta (duelo)",
+    "description": "Cuando un personaje ataca a un adversario, ningún otro personaje debe atacar a ese mismo adversario durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Asigna cada enemigo a un único atacante y evita áreas compartidas."
+  },
+  "162": {
+    "name": "Gelatina Real de Menta (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "163": {
+    "name": "Gelatina Real de Fresa (duelo)",
+    "description": "Cuando un personaje ataca a un adversario, ningún otro personaje debe atacar a ese mismo adversario durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Asigna cada enemigo a un único atacante y evita áreas compartidas."
+  },
+  "164": {
+    "name": "Gelatina Real de Fresa (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "165": {
+    "name": "Gelatina Real de Limón (duelo)",
+    "description": "Cuando un personaje ataca a un adversario, ningún otro personaje debe atacar a ese mismo adversario durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Asigna cada enemigo a un único atacante y evita áreas compartidas."
+  },
+  "166": {
+    "name": "Gelatina Real de Limón (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "167": {
+    "name": "Gelatina Real Azul (duelo)",
+    "description": "Cuando un personaje ataca a un adversario, ningún otro personaje debe atacar a ese mismo adversario durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Asigna cada enemigo a un único atacante y evita áreas compartidas."
+  },
+  "168": {
+    "name": "Gelatina Real Azul (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "171": {
+    "name": "Abráknido Ancestral (nómada)",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 3,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "172": {
+    "name": "Abráknido Ancestral (primera posición)",
+    "description": "Matar al monstruo Abráknido Ancestral en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "173": {
+    "name": "Dragocerdo (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "174": {
+    "name": "Dragocerdo (versátil)",
+    "description": "Durante su turno, cada jugador solo puede realizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "175": {
+    "name": "Trankitronko (zombi)",
+    "description": "Utilizar solo un punto de movimiento en cada turno.",
+    "category": 3,
+    "rule": "oneMP",
+    "strategy": "Gasta un solo PM por turno."
+  },
+  "176": {
+    "name": "Trankitronko (manos limpias)",
+    "description": "Acabar con todos los monstruos sin ocasionarles daños directos durante todo el combate. Pueden utilizarse trampas, glifos, venenos, daños ocasionados por desplazamiento y reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "177": {
+    "name": "Maxilubo (primera posición)",
+    "description": "Matar al monstruo Maxilubo en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "178": {
+    "name": "Maxilubo (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "179": {
+    "name": "Moon (versátil)",
+    "description": "Durante su turno, cada jugador solo puede realizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "180": {
+    "name": "Moon (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "181": {
+    "name": "Silf el Rasgabola Mayor (primera posición)",
+    "description": "Matar al monstruo Silf el Rasgabola Mayor en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "182": {
+    "name": "Silf el Rasgabola Mayor (el tiempo pasa)",
+    "description": "No retirar PA a los adversarios durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Excluye ataques e invocaciones que puedan retirar PA."
+  },
+  "183": {
+    "name": "Maestro Cuerbok (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "184": {
+    "name": "Maestro Cuerbok (primera posición)",
+    "description": "Matar al monstruo Maestro Cuerbok en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "185": {
+    "name": "Rata Blanca (primera posición)",
+    "description": "Matar al monstruo Rata Blanca en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "186": {
+    "name": "Rata Blanca (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "187": {
+    "name": "Rata Negra (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "188": {
+    "name": "Rata Negra (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "189": {
+    "name": "Blop Multicolor Real (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "190": {
+    "name": "Blop Multicolor Real (duelo)",
+    "description": "Cuando un personaje ataca a un adversario, ningún otro personaje debe atacar a ese mismo adversario durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Asigna cada enemigo a un único atacante y evita áreas compartidas."
+  },
+  "191": {
+    "name": "Minotauroro (anacoreta)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "farAlly",
+    "strategy": "Intenta terminar separado de los aliados."
+  },
+  "192": {
+    "name": "Minotauroro (manos limpias)",
+    "description": "Acabar con todos los monstruos sin ocasionarles daños directos durante todo el combate. Pueden utilizarse trampas, glifos, venenos, daños ocasionados por desplazamiento y reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "193": {
+    "name": "Jalamut Real (manos limpias)",
+    "description": "Acabar con todos los monstruos sin ocasionarles daños directos durante todo el combate. Pueden utilizarse trampas, glifos, venenos, daños ocasionados por desplazamiento y reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "194": {
+    "name": "Jalamut Real (primera posición)",
+    "description": "Matar al monstruo Jalamut Real en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "197": {
+    "name": "Tofu Real (última posición)",
+    "description": "Matar al monstruo Tofu Real en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "198": {
+    "name": "Tofu Real (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "199": {
+    "name": "Cocabulia (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "200": {
+    "name": "Cocabulia (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "201": {
+    "name": "Skonk (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "202": {
+    "name": "Skonk (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "207": {
+    "name": "Roble Blando (libertad)",
+    "description": "Los personajes no deben retirar ni PM ni AL a sus adversarios.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Evita los efectos de retirada de PM y alcance."
+  },
+  "208": {
+    "name": "Roble Blando (primera posición)",
+    "description": "Matar al monstruo Roble Blando en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "209": {
+    "name": "Tynril Atónito (intocable)",
+    "description": "No perder puntos de vida o puntos de escudo en cuerpo a cuerpo durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Mantén distancia y evita acabar junto a un enemigo o su invocación."
+  },
+  "210": {
+    "name": "Tynril Atónito (zombi)",
+    "description": "Utilizar solo un punto de movimiento en cada turno.",
+    "category": 3,
+    "rule": "oneMP",
+    "strategy": "Gasta un solo PM por turno."
+  },
+  "211": {
+    "name": "Morsagüino Real (última posición)",
+    "description": "Matar al monstruo Morsagüino Real en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "212": {
+    "name": "Morsagüino Real (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "213": {
+    "name": "Ben el Ripata (¡circulen!)",
+    "description": "No retirar PM a los adversarios durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Evita hechizos con retirada de PM, incluso si también hacen daño."
+  },
+  "214": {
+    "name": "Ben el Ripata (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "215": {
+    "name": "Sfinter Cell (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "216": {
+    "name": "Sfinter Cell (última posición)",
+    "description": "Matar al monstruo Sfinter Cell en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "217": {
+    "name": "Kimbo (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "218": {
+    "name": "Kimbo (primera posición)",
+    "description": "Matar al monstruo Kimbo en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "219": {
+    "name": "Minotot (¡circulen!)",
+    "description": "No retirar PM a los adversarios durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Evita hechizos con retirada de PM, incluso si también hacen daño."
+  },
+  "220": {
+    "name": "Minotot (primera posición)",
+    "description": "Matar al monstruo Minotot en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "221": {
+    "name": "Obsidiantre (primera posición)",
+    "description": "Matar al monstruo Obsidiantre en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "222": {
+    "name": "Obsidiantre (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "223": {
+    "name": "Tengu Gélifux (primera posición)",
+    "description": "Matar al monstruo Tengu Gélifux en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "224": {
+    "name": "Tengu Gélifux (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "225": {
+    "name": "Cil (místico)",
+    "description": "Utilizar solamente hechizos durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Usa hechizos y evita los ataques con arma."
+  },
+  "226": {
+    "name": "Cil (zombi)",
+    "description": "Utilizar solo un punto de movimiento en cada turno.",
+    "category": 3,
+    "rule": "oneMP",
+    "strategy": "Gasta un solo PM por turno."
+  },
+  "227": {
+    "name": "Kralamar Gigante (nómada)",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 3,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "228": {
+    "name": "Kralamar Gigante (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "229": {
+    "name": "Bworker (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "230": {
+    "name": "Bworker (rápido y furioso)",
+    "description": "Cuando se ataca a un adversario, hay que acabar con él en 3 turnos o menos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Ataca de uno en uno y termina cada objetivo antes del plazo de tres turnos."
+  },
+  "231": {
+    "name": "Ugah (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "232": {
+    "name": "Ugah (última posición)",
+    "description": "Matar al monstruo Ugah en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "233": {
+    "name": "Tejossus (última posición)",
+    "description": "Matar al monstruo Tejonom en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "234": {
+    "name": "Tejossus (primera posición)",
+    "description": "Matar al monstruo Profesor Xa en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "235": {
+    "name": "Fuji Gélifux Nodriza (última posición)",
+    "description": "Matar al monstruo Fuji Gélifux Nodriza en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "236": {
+    "name": "Fuji Gélifux Nodriza (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "237": {
+    "name": "Esmígol (versátil)",
+    "description": "Durante su turno, cada jugador solo puede realizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "238": {
+    "name": "Esmígol (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "239": {
+    "name": "Golosotrón Real (primera posición)",
+    "description": "Matar al monstruo Golosotrón Real en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "240": {
+    "name": "Golosotrón Real (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "241": {
+    "name": "Pikabeto (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "242": {
+    "name": "Pikabeto (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "243": {
+    "name": "Pikabeto (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "244": {
+    "name": "Chanta Klaus (primera posición)",
+    "description": "Matar al monstruo Chanta Klaus en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "245": {
+    "name": "Chanta Klaus (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "246": {
+    "name": "Chanta Klaus (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "247": {
+    "name": "Papa No-es (nómada)",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 3,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "248": {
+    "name": "Papa No-es (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "249": {
+    "name": "Papa No-es (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "250": {
+    "name": "Pikabeto (Crono 8 turnos)",
+    "description": "Terminar el combate en menos de 8 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 7."
+  },
+  "251": {
+    "name": "Chanta Klaus (Crono 8 turnos)",
+    "description": "Terminar el combate en menos de 8 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 7."
+  },
+  "252": {
+    "name": "Papa No-es (Crono 8 turnos)",
+    "description": "Terminar el combate en menos de 8 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 7."
+  },
+  "253": {
+    "name": "Nileza (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 40 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 40 turnos o menos."
+  },
+  "254": {
+    "name": "Mizz Frizz (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 40 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 40 turnos o menos."
+  },
+  "255": {
+    "name": "Sylargh (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 40 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 40 turnos o menos."
+  },
+  "256": {
+    "name": "Klim (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 40 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 40 turnos o menos."
+  },
+  "257": {
+    "name": "Conde Kontatrás (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 40 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 40 turnos o menos."
+  },
+  "258": {
+    "name": "Nileza (pusilánime)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "259": {
+    "name": "Klim (pusilánime)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "260": {
+    "name": "Mizz Frizz (nómada)",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 3,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "261": {
+    "name": "Klim (nómada)",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 3,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "262": {
+    "name": "Sylargh (anacoreta)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "farAlly",
+    "strategy": "Intenta terminar separado de los aliados."
+  },
+  "263": {
+    "name": "Conde Kontatrás (versátil)",
+    "description": "Durante su turno, cada jugador solo puede realizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "264": {
+    "name": "Nileza (última posición)",
+    "description": "Matar al monstruo Nileza en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "265": {
+    "name": "Mizz Frizz (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "266": {
+    "name": "Sylargh (bárbaro)",
+    "description": "Acabar con todos los monstruos usando un arma.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Debilita a distancia y reserva un ataque de arma para cada remate."
+  },
+  "267": {
+    "name": "Conde Kontatrás (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "268": {
+    "name": "Conde Kontatrás y Nileza",
+    "description": "Acabar con el conde Kontatrás y Nileza en un mismo combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reúne a los dos jefes del objetivo y derrótalos en la misma pelea."
+  },
+  "269": {
+    "name": "Kontatrás y Mizz Frizz",
+    "description": "Acabar con el conde Kontatrás y Mizz Frizz en un mismo combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reúne a los dos jefes del objetivo y derrótalos en la misma pelea."
+  },
+  "270": {
+    "name": "Conde Kontatrás y Sylargh",
+    "description": "Acabar con el conde Kontatrás y Sylargh en un mismo combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reúne a los dos jefes del objetivo y derrótalos en la misma pelea."
+  },
+  "271": {
+    "name": "Conde Kontatrás y Klim",
+    "description": "Acabar con el conde Kontatrás y Klim en un mismo combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reúne a los dos jefes del objetivo y derrótalos en la misma pelea."
+  },
+  "272": {
+    "name": "Grozilla y Grasmera - sonámbulos (Crono 8 turnos)",
+    "description": "Terminar el combate en menos de 8 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 7."
+  },
+  "273": {
+    "name": "Grozilla y Grasmera - sonámbulos (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "274": {
+    "name": "Grozilla y Grasmera - sonámbulos (manos limpias)",
+    "description": "Acabar con todos los monstruos sin ocasionarles daños directos durante todo el combate. Pueden utilizarse trampas, glifos, venenos, daños ocasionados por desplazamiento y reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "275": {
+    "name": "Grozilla y Grasmera - sonámbulos (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "276": {
+    "name": "Grozilla y Grasmera - agotados (Crono 8 turnos)",
+    "description": "Terminar el combate en menos de 8 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 7."
+  },
+  "277": {
+    "name": "Grozilla y Grasmera - agotados (primera posición)",
+    "description": "Matar al monstruo Grasmera agotado en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "278": {
+    "name": "Grozilla y Grasmera - agotados (pegajoso)",
+    "description": "Acabar el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "279": {
+    "name": "Grozilla y Grasmera - agotados (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "280": {
+    "name": "Grozilla y Grasmera - cansados (Crono 8 turnos)",
+    "description": "Terminar el combate en menos de 8 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 7."
+  },
+  "281": {
+    "name": "Grozilla y Grasmera - cansados (nómada)",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 3,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "282": {
+    "name": "Grozilla y Grasmera - cansados (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "283": {
+    "name": "Grozilla y Grasmera - cansados (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "284": {
+    "name": "Grozilla y Grasmera (Crono 8 turnos)",
+    "description": "Terminar el combate en menos de 8 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 7."
+  },
+  "285": {
+    "name": "Grozilla y Grasmera (zombi)",
+    "description": "Utilizar solo un punto de movimiento en cada turno.",
+    "category": 3,
+    "rule": "oneMP",
+    "strategy": "Gasta un solo PM por turno."
+  },
+  "286": {
+    "name": "Grozilla y Grasmera (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "287": {
+    "name": "Grozilla y Grasmera (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "288": {
+    "name": "Wey Wobot (manos limpias)",
+    "description": "Acabar con todos los monstruos sin ocasionarles daños directos durante todo el combate. Pueden utilizarse trampas, glifos, venenos, daños ocasionados por desplazamiento y reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "289": {
+    "name": "Wey Wobot (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "290": {
+    "name": "Wey Wobot (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "291": {
+    "name": "Haluín (Crono 8 turnos)",
+    "description": "Terminar el combate en menos de 8 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 7."
+  },
+  "292": {
+    "name": "Haluín (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "293": {
+    "name": "Haluín (última posición)",
+    "description": "Matar al monstruo Haluín en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "294": {
+    "name": "Haluín (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "295": {
+    "name": "Hueso Pesado (versátil)",
+    "description": "Durante su turno, cada jugador solo puede realizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "296": {
+    "name": "Hueso Pesado (manos limpias)",
+    "description": "Acabar con todos los monstruos sin ocasionarles daños directos durante todo el combate. Pueden utilizarse trampas, glifos, venenos, daños ocasionados por desplazamiento y reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "297": {
+    "name": "Deleghuado de Personal (Crono 20 turnos)",
+    "description": "Terminar el combate en menos de 20 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 19."
+  },
+  "298": {
+    "name": "Hueso Pesado (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "299": {
+    "name": "Deleghuado de Personal (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 39 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 39 turnos o menos."
+  },
+  "300": {
+    "name": "Deleghuado de Personal (Superviviente)",
+    "description": "Ningún aliado debe morir.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Protege al aliado más herido y evita exponerlo al final del turno."
+  },
+  "301": {
+    "name": "Deleghuado de Personal",
+    "description": "No termines nunca tu turno en una casilla adyacente a la de uno de tus adversarios.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "302": {
+    "name": "Hueso Pesado (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 9 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 8."
+  },
+  "303": {
+    "name": "Coronano (versátil)",
+    "description": "Durante su turno, cada jugador solo puede realizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "304": {
+    "name": "Coronano (manos limpias)",
+    "description": "Acabar con todos los monstruos sin ocasionarles daños directos durante todo el combate. Pueden utilizarse trampas, glifos, venenos, daños ocasionados por desplazamiento y reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "305": {
+    "name": "Coronano (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "306": {
+    "name": "Rey Eskamoso (estatua)",
+    "description": "Acabar el turno en la misma casilla donde se empezó durante todo el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "307": {
+    "name": "Rey Eskamoso (última posición)",
+    "description": "Matar al monstruo Rey Eskamoso en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "308": {
+    "name": "Rey Eskamoso (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "309": {
+    "name": "Zombruto (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "310": {
+    "name": "Zombruto (pusilánime)",
+    "description": "No termines nunca tu turno en una casilla adyacente a la de uno de tus adversarios.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "311": {
+    "name": "Zombruto (versátil)",
+    "description": "Durante su turno, cada jugador solo puede realizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "312": {
+    "name": "Kanígrula (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "313": {
+    "name": "Kanígrula (manos limpias)",
+    "description": "Acabar con todos los monstruos sin ocasionarles daños directos durante todo el combate. Pueden utilizarse trampas, glifos, venenos, daños ocasionados por desplazamiento y reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "314": {
+    "name": "Kanígrula (primera posición)",
+    "description": "Matar al monstruo Kanígrula en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "315": {
+    "name": "Guardián Crujakillian (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "316": {
+    "name": "Guardián Crujakillian (última posición)",
+    "description": "Matar al monstruo Guardián Crujakillian en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "317": {
+    "name": "Guardián Crujakillian (zombi)",
+    "description": "Utilizar solo un punto de movimiento en cada turno.",
+    "category": 3,
+    "rule": "oneMP",
+    "strategy": "Gasta un solo PM por turno."
+  },
+  "318": {
+    "name": "Tanukui San (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "319": {
+    "name": "Tanukui San (nómada)",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 3,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "320": {
+    "name": "Tanukui San (blitzkrieg)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "321": {
+    "name": "Nagate (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "322": {
+    "name": "Nagate (audaz)",
+    "description": "Acabar el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "323": {
+    "name": "Nagate (última posición)",
+    "description": "Matar al monstruo Nagate en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "324": {
+    "name": "Funoroshi (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "325": {
+    "name": "Funoroshi (anacoreta)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "farAlly",
+    "strategy": "Intenta terminar separado de los aliados."
+  },
+  "326": {
+    "name": "Funoroshi (última posición)",
+    "description": "Matar al monstruo Funoroshi en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "327": {
+    "name": "Shihan (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "328": {
+    "name": "Shihan (primera posición)",
+    "description": "Matar al monstruo Shihan en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "329": {
+    "name": "Shihan (pusilánime)",
+    "description": "No termines nunca tu turno en una casilla adyacente a la de uno de tus adversarios.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "330": {
+    "name": "Kodámade (primera posición)",
+    "description": "Matar al monstruo Kodámade en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "331": {
+    "name": "Kodámade (anacoreta)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un aliado.",
+    "category": 3,
+    "rule": "farAlly",
+    "strategy": "Intenta terminar separado de los aliados."
+  },
+  "332": {
+    "name": "Kodámade (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "333": {
+    "name": "Místico",
+    "description": "Durante el tiempo que dure el combate, utiliza solamente hechizos.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Usa hechizos y evita los ataques con arma."
+  },
+  "334": {
+    "name": "Abnegación",
+    "description": "Nadie puede recibir curas durante su turno.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Evita curarte en tu propio turno, incluido el robo de vida."
+  },
+  "335": {
+    "name": "Anacoreta",
+    "description": "No termines nunca tu turno en una casilla adyacente a la de uno de tus aliados.",
+    "category": 9,
+    "rule": "farAlly",
+    "strategy": "Intenta terminar separado de los aliados."
+  },
+  "336": {
+    "name": "Bárbaro",
+    "description": "Acabar con todos los monstruos usando un arma.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Debilita a distancia y reserva un ataque de arma para cada remate."
+  },
+  "337": {
+    "name": "Blitzkrieg",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de que comience su turno.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Antes de atacar comprueba que el equipo pueda rematar antes del turno enemigo."
+  },
+  "338": {
+    "name": "Circulando",
+    "description": "No quites PM a los adversarios mientras dure el combate.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Evita hechizos con retirada de PM, incluso si también hacen daño."
+  },
+  "339": {
+    "name": "Pegajoso",
+    "description": "Acaba tu turno en una de las casillas pegadas a las de uno de tus aliados.",
+    "category": 9,
+    "rule": "nearAlly",
+    "strategy": "Busca una casilla final contigua a otro aliado."
+  },
+  "340": {
+    "name": "Contaminación",
+    "description": "Cuando un aliado pierde puntos de vida o de escudo, dispones de 5 turnos para rematar a tu aliado.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Vigila desde qué turno recibió daño cada aliado. Requiere decisión manual."
+  },
+  "341": {
+    "name": "Cruel",
+    "description": "Debes matar a los adversarios en orden creciente de nivel.",
+    "category": 9,
+    "rule": "lowFirst",
+    "strategy": "Empieza por los enemigos de nivel más bajo. Revisa las áreas antes de lanzar."
+  },
+  "342": {
+    "name": "Dos por el precio de uno",
+    "description": "Cuando un personaje mata a un adversario, tiene que matar obligatoriamente a un (y solo a un) segundo adversario durante su turno. (Las invocaciones de los adversarios no cuentan)",
+    "category": 9,
+    "rule": null,
+    "strategy": "Prepara dos bajas por turno o evita rematar. No cuentes invocaciones."
+  },
+  "343": {
+    "name": "Duelo",
+    "description": "Cuando un personaje ataca a un adversario, ningún otro personaje debe atacar a ese mismo adversario durante el tiempo que dure el combate.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Asigna cada enemigo a un único atacante y evita áreas compartidas."
+  },
+  "344": {
+    "name": "Elemental",
+    "description": "Utiliza el mismo elemento de ataque durante todo el combate.",
+    "category": 9,
+    "rule": "elemental",
+    "strategy": "El héroe pasa. Con Impetuoso intenta gastar los PA en zonas vacías. El principal conserva sus hechizos seleccionados."
+  },
+  "345": {
+    "name": "Focalización",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de atacar a otro adversario.",
+    "category": 9,
+    "rule": "focus",
+    "strategy": "Concentra los golpes del equipo en un enemigo hasta que caiga."
+  },
+  "346": {
+    "name": "Sepulturero",
+    "description": "Durante el tiempo que dure el combate, invoca un chaferloko cada vez que el hechizo esté disponible.",
+    "category": 9,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Invocación de Chaferloko al estar disponible, aunque esté fuera de la selección. Busca una casilla libre.",
+    "required": {
+      "name": "Invocación de Chaferloko",
+      "ids": [
+        373
+      ],
+      "target": "free"
+    }
+  },
+  "347": {
+    "name": "Audaz",
+    "description": "Acaba tu turno en una de las casillas pegadas a las de uno de tus adversarios.",
+    "category": 9,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "348": {
+    "name": "Crono (10 turnos)",
+    "description": "Crono",
+    "category": 9,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "349": {
+    "name": "Imprevisible",
+    "description": "Todos los ataques deben ir dirigidos a un mismo objetivo que se designa en cada turno de un personaje.",
+    "category": 9,
+    "rule": "marked",
+    "strategy": "Comprueba el objetivo asignado en cada turno y evita dañar otros enemigos."
+  },
+  "350": {
+    "name": "Incurable",
+    "description": "No debes realizar curas durante el tiempo que dure el combate.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Desactiva curas, robos de vida y aliados que curen automáticamente."
+  },
+  "351": {
+    "name": "Intocable",
+    "description": "No debes perder puntos de vida o puntos de escudo durante el tiempo que dure el combate.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Mantén distancia y evita acabar junto a un enemigo o su invocación."
+  },
+  "352": {
+    "name": "El tiempo pasa",
+    "description": "No quites PA a los adversarios durante el tiempo que dure el combate.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Excluye ataques e invocaciones que puedan retirar PA."
+  },
+  "353": {
+    "name": "Mazmorrín",
+    "description": "El personaje de menor nivel debe acabar con todos los adversarios.",
+    "category": 9,
+    "rule": "lowest",
+    "strategy": "Reserva los remates al personaje de menor nivel."
+  },
+  "354": {
+    "name": "Manos limpias",
+    "description": "Acaba con los monstruos sin ocasionarles daños directos durante lo que dure el combate. Puedes utilizar trampas, glifos, venenos, daños ocasionados por desplazamiento, reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "355": {
+    "name": "Nómada",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 9,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "356": {
+    "name": "Ordenado",
+    "description": "Acaba con los adversarios en orden descendente de nivel.",
+    "category": 9,
+    "rule": "highFirst",
+    "strategy": "Remata de mayor a menor nivel y evita bajas accidentales en zona."
+  },
+  "357": {
+    "name": "Reparto",
+    "description": "Cada personaje debe matar al menos a un adversario (que no sea una invocación) durante el combate.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Asigna una baja a cada personaje antes de rematar enemigos adicionales."
+  },
+  "358": {
+    "name": "Perdido de vista",
+    "description": "No reduzcas el alcance de los adversarios durante el tiempo que dure el combate.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Evita efectos de reducción de alcance."
+  },
+  "359": {
+    "name": "Pusilánime",
+    "description": "No termines nunca tu turno en una casilla adyacente a la de uno de tus adversarios.",
+    "category": 9,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "360": {
+    "name": "Impetuoso",
+    "description": "Utiliza todos tus puntos de acción antes de acabar tu turno.",
+    "category": 9,
+    "rule": "allAP",
+    "strategy": "Busca gastar los PA exactos con ataques y mejoras propias seleccionadas. Recalcula después de cada lanzamiento."
+  },
+  "361": {
+    "name": "Estatua",
+    "description": "Acaba tu turno en la misma casilla donde lo empezaste, hasta que acabe el combate.",
+    "category": 9,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "362": {
+    "name": "Superviviente",
+    "description": "Ningún aliado debe morir.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Protege al aliado más herido y evita exponerlo al final del turno."
+  },
+  "363": {
+    "name": "Versátil",
+    "description": "Versátil",
+    "category": 9,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "364": {
+    "name": "Zombi",
+    "description": "Utiliza solo un punto de movimiento en cada turno.",
+    "category": 9,
+    "rule": "oneMP",
+    "strategy": "Gasta un solo PM por turno."
+  },
+  "365": {
+    "name": "Ahorrador",
+    "description": "Durante el tiempo que dure el combate, cada personaje solo debe utilizar la misma acción una única vez.",
+    "category": 9,
+    "rule": "onceFight",
+    "strategy": "Evita repetir un hechizo del personaje en toda la pelea."
+  },
+  "366": {
+    "name": "Rápido y furioso",
+    "description": "Cuando se ataca a un adversario, hay que acabar con él en 3 turnos o menos.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Ataca de uno en uno y termina cada objetivo antes del plazo de tres turnos."
+  },
+  "368": {
+    "name": "Previsor",
+    "description": "Nunca utilices todos tus puntos de acción durante tu turno.",
+    "category": 1,
+    "rule": "saveAP",
+    "strategy": "Reserva al menos un PA al seleccionar hechizos y combos."
+  },
+  "369": {
+    "name": "Sin prisas",
+    "description": "Conserva siempre como mínimo 1 PM disponible en cada turno.",
+    "category": 1,
+    "rule": "saveMP",
+    "strategy": "Conserva un PM al buscar recorridos."
+  },
+  "370": {
+    "name": "Estático",
+    "description": "No intentar nunca atraer ni empujar a un adversario durante todo el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": "noPush",
+    "strategy": "Tormenta solo se lanza si todos los enemigos alcanzados están en el centro. Esta regla cubre únicamente Tormenta."
+  },
+  "373": {
+    "name": "Esquivo",
+    "description": "Evita que te plaquen durante todo el combate.",
+    "category": 1,
+    "rule": "dodge",
+    "strategy": "Evita salir de casillas con riesgo de placaje."
+  },
+  "374": {
+    "name": "Alter Ego",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Doble cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Doble al estar disponible, aunque esté fuera de la selección. Busca una casilla libre.",
+    "required": {
+      "name": "Doble",
+      "ids": [
+        74,
+        7199
+      ],
+      "target": "free"
+    }
+  },
+  "375": {
+    "name": "Arqueólogo",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Cofre Animado cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Cofre animado al estar disponible, aunque esté fuera de la selección. Busca una casilla libre.",
+    "required": {
+      "name": "Cofre animado",
+      "ids": [
+        6821
+      ],
+      "target": "free"
+    }
+  },
+  "376": {
+    "name": "Amigo Fiel",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Invocación de Cunejo cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Invocación de Cunejo al estar disponible, aunque esté fuera de la selección. Busca una casilla libre.",
+    "required": {
+      "name": "Invocación de Cunejo",
+      "ids": [
+        5673
+      ],
+      "target": "free"
+    }
+  },
+  "377": {
+    "name": "Cuchicuchi",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Chute Motivador cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Chute Motivador al estar disponible, aunque esté fuera de la selección. Busca un aliado o una casilla vacía permitida.",
+    "required": {
+      "name": "Chute Motivador",
+      "ids": [
+        4472
+      ],
+      "target": "ally"
+    }
+  },
+  "378": {
+    "name": "Protector",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Heroísmo cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Heroísmo al estar disponible, aunque esté fuera de la selección. Busca un aliado o una casilla vacía permitida.",
+    "required": {
+      "name": "Heroísmo",
+      "ids": [
+        6801
+      ],
+      "target": "ally"
+    }
+  },
+  "379": {
+    "name": "Sediento",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Embriaguez cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Embriaguez al estar disponible, aunque esté fuera de la selección. Busca una casilla libre.",
+    "required": {
+      "name": "Embriaguez",
+      "ids": [
+        423
+      ],
+      "target": "free"
+    }
+  },
+  "380": {
+    "name": "Horticultor",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Árbol de Vida cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Árbol de Vida al estar disponible, aunque esté fuera de la selección. Comprueba el tipo de invocación o casilla que admite el hechizo.",
+    "required": {
+      "name": "Árbol de Vida",
+      "ids": [
+        426
+      ],
+      "target": "summon"
+    }
+  },
+  "381": {
+    "name": "Balizaje",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Baliza de Recuerdo cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Baliza de Recuerdo al estar disponible, aunque esté fuera de la selección. Comprueba el tipo de invocación o casilla que admite el hechizo.",
+    "required": {
+      "name": "Baliza de Recuerdo",
+      "ids": [
+        5825,
+        12445
+      ],
+      "target": "summon"
+    }
+  },
+  "382": {
+    "name": "Estación del Norte",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Duelo cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Duelo al estar disponible, aunque esté fuera de la selección. Busca un enemigo válido o una casilla vacía permitida.",
+    "required": {
+      "name": "Duelo",
+      "ids": [
+        8123
+      ],
+      "target": "enemy"
+    }
+  },
+  "383": {
+    "name": "Truhan",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Jugarreta cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Jugarreta al estar disponible, aunque esté fuera de la selección. Comprueba el tipo de invocación o casilla que admite el hechizo.",
+    "required": {
+      "name": "Jugarreta",
+      "ids": [
+        2803
+      ],
+      "target": "summon"
+    }
+  },
+  "384": {
+    "name": "Disturbio",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Rolbac cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Rolbac al estar disponible, aunque esté fuera de la selección. Se lanza sobre el propio personaje.",
+    "required": {
+      "name": "Rolbac",
+      "ids": [
+        7355
+      ],
+      "target": "self"
+    }
+  },
+  "385": {
+    "name": "Quien bien ama, bien castiga",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Castigo Vitalesco cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Castigo Vitalesco al estar disponible, aunque esté fuera de la selección. Se lanza sobre el propio personaje.",
+    "required": {
+      "name": "Castigo Vitalesco",
+      "ids": [
+        5935,
+        6313
+      ],
+      "target": "self"
+    }
+  },
+  "386": {
+    "name": "Baile de máscaras",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Máscara del Lozano cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Máscara del Lozano al estar disponible, aunque esté fuera de la selección. Se lanza sobre el propio personaje.",
+    "required": {
+      "name": "Máscara del Lozano",
+      "ids": [
+        6121
+      ],
+      "target": "self"
+    }
+  },
+  "387": {
+    "name": "Estratega",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Escafandra cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Escafandra al estar disponible, aunque esté fuera de la selección. Se lanza sobre el propio personaje.",
+    "required": {
+      "name": "Escafandra",
+      "ids": [
+        3202
+      ],
+      "target": "self"
+    }
+  },
+  "388": {
+    "name": "Rápido y furioso",
+    "description": "Cuando un adversario recibe un ataque, hay que rematarlo en 3 turnos o menos.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Ataca de uno en uno y termina cada objetivo antes del plazo de tres turnos."
+  },
+  "389": {
+    "name": "Inestable",
+    "description": "No infligir nunca daños de un mismo elemento seguidos o simultáneamente.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Alterna elementos entre impactos y evita golpes simultáneos del mismo elemento."
+  },
+  "390": {
+    "name": "Previsor",
+    "description": "Nunca utilices todos tus puntos de acción durante tu turno.",
+    "category": 9,
+    "rule": "saveAP",
+    "strategy": "Reserva al menos un PA al seleccionar hechizos y combos."
+  },
+  "391": {
+    "name": "Sin prisas",
+    "description": "Conserva siempre como mínimo 1 PM disponible en cada turno.",
+    "category": 9,
+    "rule": "saveMP",
+    "strategy": "Conserva un PM al buscar recorridos."
+  },
+  "392": {
+    "name": "Estadísticas",
+    "description": "No intentar nunca atraer ni empujar durante todo el combate.",
+    "category": 9,
+    "rule": "noPush",
+    "strategy": "Tormenta solo se lanza si todos los enemigos alcanzados están en el centro. Esta regla cubre únicamente Tormenta."
+  },
+  "393": {
+    "name": "Frontal",
+    "description": "Durante el tiempo que dure el combate, ocasiona solamente daños directos. No puedes utilizar trampas, glifos, venenos, daños ocasionados por desplazamiento, reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 9,
+    "rule": null,
+    "strategy": "Usa daño directo sin invocaciones, venenos ni desplazamientos dañinos."
+  },
+  "394": {
+    "name": "Esquivo",
+    "description": "Evita que te plaquen durante todo el combate.",
+    "category": 9,
+    "rule": "dodge",
+    "strategy": "Evita salir de casillas con riesgo de placaje."
+  },
+  "395": {
+    "name": "Pío Celestial (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "396": {
+    "name": "Pío Celestial (Crono 5 turnos)",
+    "description": "Terminar el combate en menos de 5 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 4."
+  },
+  "397": {
+    "name": "Pío Celestial (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "398": {
+    "name": "Pulp Sanguíneo (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "399": {
+    "name": "Pulp Sanguíneo (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "400": {
+    "name": "Pulp Sanguíneo (Crono 5 turnos)",
+    "description": "Terminar el combate en menos de 5 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 4."
+  },
+  "401": {
+    "name": "Tofu Celestial (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "402": {
+    "name": "Tofu Celestial (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "403": {
+    "name": "Tofu Celestial (Crono 5 turnos)",
+    "description": "Terminar el combate en menos de 5 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 4."
+  },
+  "404": {
+    "name": "Jalató Celestial (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "405": {
+    "name": "Jalató Celestial (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "406": {
+    "name": "Jalató Celestial (Crono 5 turnos)",
+    "description": "Terminar el combate en menos de 5 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 4."
+  },
+  "407": {
+    "name": "Jabalí Celestial (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "408": {
+    "name": "Jabalí Celestial (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "409": {
+    "name": "Jabalí Celestial (Crono 5 turnos)",
+    "description": "Terminar el combate en menos de 5 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 4."
+  },
+  "410": {
+    "name": "Arakna Celestial (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "411": {
+    "name": "Arakna Celestial (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "412": {
+    "name": "Arakna Celestial (Crono 5 turnos)",
+    "description": "Terminar el combate en menos de 5 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 4."
+  },
+  "413": {
+    "name": "Troololens (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "414": {
+    "name": "Troololens (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "415": {
+    "name": "Troololens (Crono 5 turnos)",
+    "description": "Terminar el combate en menos de 5 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 4."
+  },
+  "416": {
+    "name": "Fanfatrool (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "417": {
+    "name": "Fanfatrool (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "418": {
+    "name": "Fanfatrool (Crono 5 turnos)",
+    "description": "Terminar el combate en menos de 5 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 4."
+  },
+  "419": {
+    "name": "Belladona (sin prisas)",
+    "description": "Conserva siempre como mínimo 1 PM disponible en cada turno.",
+    "category": 3,
+    "rule": "saveMP",
+    "strategy": "Conserva un PM al buscar recorridos."
+  },
+  "420": {
+    "name": "Belladona (última posición)",
+    "description": "Matar al monstruo Belladona en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "421": {
+    "name": "Belladona (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "422": {
+    "name": "Crono 5 turnos",
+    "description": "Terminar el combate en menos de 5 turnos.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 4."
+  },
+  "423": {
+    "name": "Plantado en el suelo",
+    "description": "No intentar teletransportar ni intercambiar posición durante todo el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 1,
+    "rule": "noJump",
+    "strategy": "Bloquea Salto y los efectos directos de teletransporte e intercambio, incluso en planes alternativos."
+  },
+  "424": {
+    "name": "Battle Royale",
+    "description": "Solo debe quedar un aliado con vida al final del combate.",
+    "category": 1,
+    "rule": "survivor",
+    "strategy": "Con un enemigo restante, el Yopuka intenta derrotar al Feca equipado con Tormenta durante un máximo de dos rondas. La zona debe alcanzar solo al Feca."
+  },
+  "425": {
+    "name": "Cabeza de turco",
+    "description": "El aliado elegido debe ser rematado por un aliado antes de terminar el combate. No se debe rematar a ningún otro aliado antes que a este.",
+    "category": 1,
+    "rule": null,
+    "strategy": "Comprueba qué aliado está señalado. La intervención sobre aliados es manual."
+  },
+  "426": {
+    "name": "Battle Royale",
+    "description": "Solo debe quedar un aliado con vida al final del combate.",
+    "category": 1,
+    "rule": "survivor",
+    "strategy": "Con un enemigo restante, el Yopuka intenta derrotar al Feca equipado con Tormenta durante un máximo de dos rondas. La zona debe alcanzar solo al Feca."
+  },
+  "427": {
+    "name": "Battle Royale",
+    "description": "Solo debe quedar un aliado con vida al final del combate.",
+    "category": 1,
+    "rule": "survivor",
+    "strategy": "Con un enemigo restante, el Yopuka intenta derrotar al Feca equipado con Tormenta durante un máximo de dos rondas. La zona debe alcanzar solo al Feca."
+  },
+  "429": {
+    "name": "Katamashii (manos limpias)",
+    "description": "Acaba con los monstruos sin ocasionarles daños directos durante lo que dure el combate. Puedes utilizar trampas, glifos, venenos, daños ocasionados por desplazamiento, reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "430": {
+    "name": "Katamashii (audaz)",
+    "description": "Acaba tu turno en una de las casillas pegadas a las de uno de tus adversarios.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "431": {
+    "name": "Katamashii (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 20 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 20 turnos o menos."
+  },
+  "432": {
+    "name": "Hell Mina (primera posición)",
+    "description": "Matar al monstruo Hell Mina en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "433": {
+    "name": "Hell Mina (superviviente)",
+    "description": "Ningún aliado debe morir.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Protege al aliado más herido y evita exponerlo al final del turno."
+  },
+  "434": {
+    "name": "Hell Mina (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "436": {
+    "name": "Pinchóguiz (nómada)",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 3,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "437": {
+    "name": "Perfidotroz (pusilánime)",
+    "description": "No terminar nunca tu turno en una casilla adyacente a la de uno de tus adversarios.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "438": {
+    "name": "Escoliopendra (sin prisas)",
+    "description": "Conserva siempre como mínimo 1 PM disponible en cada turno.",
+    "category": 3,
+    "rule": "saveMP",
+    "strategy": "Conserva un PM al buscar recorridos."
+  },
+  "439": {
+    "name": "Gangrecán (plantado en el suelo)",
+    "description": "No intentar teletransportar ni intercambiar posición durante todo el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 3,
+    "rule": "noJump",
+    "strategy": "Bloquea Salto y los efectos directos de teletransporte e intercambio, incluso en planes alternativos."
+  },
+  "440": {
+    "name": "Bábaro (estático)",
+    "description": "No intentar nunca atraer ni empujar a un adversario durante todo el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 3,
+    "rule": "noPush",
+    "strategy": "Tormenta solo se lanza si todos los enemigos alcanzados están en el centro. Esta regla cubre únicamente Tormenta."
+  },
+  "441": {
+    "name": "Yawa (audaz)",
+    "description": "Acabar tu turno en una de las casillas pegadas a las de uno de tus adversarios.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "442": {
+    "name": "Zenubio (intocable)",
+    "description": "No perder puntos de vida o puntos de escudo en cuerpo a cuerpo durante todo el combate.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Mantén distancia y evita acabar junto a un enemigo o su invocación."
+  },
+  "443": {
+    "name": "Moribumdo (perdido de vista)",
+    "description": "No retirar alcance a los adversarios durante el tiempo que dure el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Evita efectos de reducción de alcance."
+  },
+  "444": {
+    "name": "Demoloch (esquivo)",
+    "description": "Evitar que te plaquen durante todo el combate.",
+    "category": 3,
+    "rule": "dodge",
+    "strategy": "Evita salir de casillas con riesgo de placaje."
+  },
+  "445": {
+    "name": "Bellilit (versátil)",
+    "description": "Durante su turno, cada jugador solo puede utilizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "446": {
+    "name": "Cocodrichalcum (esquivo)",
+    "description": "Evitar que te plaquen durante todo el combate.",
+    "category": 3,
+    "rule": "dodge",
+    "strategy": "Evita salir de casillas con riesgo de placaje."
+  },
+  "447": {
+    "name": "Lázuli (Focalización)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de atacar a otro adversario.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 3,
+    "rule": "focus",
+    "strategy": "Concentra los golpes del equipo en un enemigo hasta que caiga."
+  },
+  "448": {
+    "name": "Panterror (rápido y furioso)",
+    "description": "Cuando se ataca a un adversario, hay que acabar con él en 2 turnos o menos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Ataca de uno en uno y termina cada objetivo antes del plazo de tres turnos."
+  },
+  "449": {
+    "name": "Arpilla (contaminación)",
+    "description": "Cuando un aliado pierde puntos de vida o de escudo, dispones de 5 turnos para rematar a tu aliado.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Vigila desde qué turno recibió daño cada aliado. Requiere decisión manual."
+  },
+  "450": {
+    "name": "[!] Kabahal (A bras le corps)",
+    "description": "[!] Ne jamais se faire toucher par un bras démoniaque lors du combat contre Kabahal.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Evita las zonas de impacto de los brazos demoníacos de Kabahal."
+  },
+  "451": {
+    "name": "Perfósil (primero)",
+    "description": "Matar al monstruo Perfósil en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "452": {
+    "name": "Crujóguiz (pusilánime)",
+    "description": "No terminar nunca tu turno en una casilla adyacente a la de uno de tus adversarios.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "453": {
+    "name": "Servidumbre (impetuoso)",
+    "description": "Utiliza todos tus puntos de acción antes de acabar tu turno.",
+    "category": 3,
+    "rule": "allAP",
+    "strategy": "Busca gastar los PA exactos con ataques y mejoras propias seleccionadas. Recalcula después de cada lanzamiento."
+  },
+  "454": {
+    "name": "Miseria (última posición)",
+    "description": "Matar al monstruo Miseria en último lugar.",
+    "category": 3,
+    "rule": "last",
+    "strategy": "Deja al objetivo marcado para el final."
+  },
+  "455": {
+    "name": "Toxoliat (nómada)",
+    "description": "Usar todos los PM disponibles en cada turno durante todo el combate.",
+    "category": 3,
+    "rule": "allMP",
+    "strategy": "Busca un recorrido seguro para gastar los PM restantes."
+  },
+  "456": {
+    "name": "Corrupción (estatua)",
+    "description": "Acaba tu turno en la misma casilla donde lo empezaste, hasta que acabe el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "457": {
+    "name": "Cuadragón (focalización)",
+    "description": "Cuando se ataca a un adversario, hay que matarlo antes de atacar a otro adversario.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 3,
+    "rule": "focus",
+    "strategy": "Concentra los golpes del equipo en un enemigo hasta que caiga."
+  },
+  "458": {
+    "name": "Guerra (audaz)",
+    "description": "Acaba tu turno en una casilla adyacente a la de uno de tus adversarios.",
+    "category": 3,
+    "rule": "nearEnemy",
+    "strategy": "Busca una casilla final contigua a un enemigo."
+  },
+  "459": {
+    "name": "Sh'Tyx (pusilánime)",
+    "description": "No terminar nunca tu turno en una casilla adyacente a la de uno de tus adversarios.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "460": {
+    "name": "Kabaal (versátil)",
+    "description": "Durante su turno, cada jugador solo puede utilizar una vez la misma acción.",
+    "category": 3,
+    "rule": "once",
+    "strategy": "Evita repetir un hechizo del personaje en el mismo turno."
+  },
+  "461": {
+    "name": "Silueta de Sombra (manos limpias)",
+    "description": "Acaba con los monstruos sin ocasionarles daños directos durante lo que dure el combate. Puedes utilizar trampas, glifos, venenos, daños ocasionados por desplazamiento, reenvíos de daños, así como atacar mediante el uso de invocaciones.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Reserva los remates para daño indirecto o invocaciones."
+  },
+  "462": {
+    "name": "Ululord (sin prisas)",
+    "description": "Conserva siempre como mínimo 1 PM disponible en cada turno.",
+    "category": 3,
+    "rule": "saveMP",
+    "strategy": "Conserva un PM al buscar recorridos."
+  },
+  "463": {
+    "name": "Kong Dhe de Montecristal (estatua)",
+    "description": "Acaba tu turno en la misma casilla donde lo empezaste, hasta que acabe el combate.",
+    "category": 3,
+    "rule": "stationary",
+    "strategy": "Conserva la casilla inicial evitando caminar y usar Salto."
+  },
+  "464": {
+    "name": "Ambra, Gran Pecadora (primera posición)",
+    "description": "Matar al monstruo Ambra, Gran Pecadora en primer lugar.",
+    "category": 3,
+    "rule": "first",
+    "strategy": "Reserva los demás remates hasta eliminar al objetivo."
+  },
+  "465": {
+    "name": "Perfósil (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "466": {
+    "name": "Crujóguiz (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "467": {
+    "name": "Servidumbre (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "468": {
+    "name": "Miseria (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "469": {
+    "name": "Toxoliat (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "470": {
+    "name": "Corrupción (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "471": {
+    "name": "Cuadragón (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "472": {
+    "name": "Guerra (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "473": {
+    "name": "Sh'Tyx (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "474": {
+    "name": "Kabaal (Crono 7 turnos)",
+    "description": "Terminar el combate en menos de 7 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 6."
+  },
+  "475": {
+    "name": "Silueta de Sombra (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "476": {
+    "name": "Ululord (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "477": {
+    "name": "Kong Dhe de Montecristal (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "478": {
+    "name": "Ambra, Gran Pecadora (Crono 10 turnos)",
+    "description": "Terminar el combate en menos de 10 turnos.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Busca cerrar la pelea como tarde en el turno 9."
+  },
+  "479": {
+    "name": "A capela",
+    "description": "Durante el tiempo que dure el combate, lanza el hechizo Vocalizaciones cada vez que se encuentre disponible.",
+    "category": 1,
+    "rule": "requiredSpell",
+    "strategy": "Prioriza Vocalizaciones al estar disponible, aunque esté fuera de la selección. Se lanza sobre el propio personaje.",
+    "required": {
+      "name": "Vocalizaciones",
+      "ids": [
+        13841,
+        14123
+      ],
+      "target": "self"
+    }
+  },
+  "480": {
+    "name": "Zabelle (pusilánime)",
+    "description": "No terminar nunca el turno en una casilla adyacente a la de un adversario.",
+    "category": 3,
+    "rule": "farEnemy",
+    "strategy": "Intenta terminar separado de todos los adversarios."
+  },
+  "481": {
+    "name": "Zabelle (dúo)",
+    "description": "Terminar el combate con dos jugadores o menos en 19 turnos como máximo.",
+    "category": 3,
+    "rule": null,
+    "strategy": "Entra con un máximo de dos personajes y termina en 19 turnos o menos."
+  },
+  "482": {
+    "name": "Zabelle (estático)",
+    "description": "No intentar nunca atraer ni empujar a un adversario durante todo el combate.\nLas invocaciones pueden hacer que el reto fracase.",
+    "category": 3,
+    "rule": "noPush",
+    "strategy": "Tormenta solo se lanza si todos los enemigos alcanzados están en el centro. Esta regla cubre únicamente Tormenta."
+  }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf8" />
+	<title>Dofucks</title>
+	<meta name="viewport" content="width=device-width, maximum-scale=1, user-scalable=no" />
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self' cdvfile: https: data: wss: gap: http: ws: 'unsafe-eval' 'unsafe-inline'; object-src 'none'">
+	<style>
+		html, body {
+			width: 100%;
+			height: 100%;
+			margin: 0;
+			padding: 0;
+			overflow: hidden;
+			background: #000;
+		}
+	</style>
+</head>
+<!-- La interfaz busca esta clase al iniciar. El juego crea su propio #dofusBody dentro. -->
+<body class="dofusBody">
+<script type="text/javascript">
+	window.utils = {};
+	window.ontouchstart = function(e) {};
+	window.openDatabase = undefined;
+
+	// Versiones y configuración oficial requerida por el cliente
+	window.appVersion = '3.14.5';
+	window.appInfo = {
+		version: window.appVersion
+	};
+
+	window._ = {
+		appVersion: window.appVersion,
+		get buildVersion() { return window.buildVersion; },
+		client: "android"
+	};
+
+	window.process = { type: "renderer" };
+
+	window.lindoAuth = {
+		open: function(url) {
+			if (!window.parent || !window.parent.dofucksAuth) {
+				return Promise.resolve({ error: 'Desktop authentication bridge is unavailable' });
+			}
+			return window.parent.dofucksAuth.openWebAuth(url);
+		}
+	};
+</script>
+<script type="text/javascript">
+	const gameBuild = new URLSearchParams(window.location.search).get('gameBuild');
+	if (gameBuild && new URL(gameBuild).protocol === 'file:') {
+		const link = document.createElement('link');
+		link.rel = 'stylesheet';
+		link.href = new URL('styles-native.css', gameBuild).href;
+		document.body.appendChild(link);
+
+		const script = document.createElement('script');
+		script.src = new URL('script.js', gameBuild).href;
+		script.addEventListener('load', function() {
+			const fixes = document.createElement('script');
+			fixes.src = new URL('fixes.js', gameBuild).href;
+			document.body.appendChild(fixes);
+		});
+		document.body.appendChild(script);
+	}
+</script>
+</body>
+</html>

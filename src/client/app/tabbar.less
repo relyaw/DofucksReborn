@@ -1,0 +1,12 @@
+.tabwrapper {
+  display:flex; align-items:center; gap:6px; overflow-x:auto; scrollbar-width:none;
+  height:40px; padding:0 12px; box-sizing:border-box; background:#0e1621; border-bottom:1px solid #273548;
+  .brand {font:700 11px "Segoe UI",sans-serif; color:#75e1cb; letter-spacing:2px; padding:0 14px 0 3px; margin-right:5px; border-right:1px solid #354052;}
+  .chip {border-radius:7px!important; flex-shrink:0; height:29px; align-items:center; background:#1c2939!important;
+    span {font:600 13px "Segoe UI",sans-serif!important; color:#bdcadb!important;}
+    svg {fill:#98adbf!important; width:17px!important; height:17px!important;}
+    &:hover {background:#304155!important;}
+    &.active {background:#1a3939!important;box-shadow:inset 0 0 0 1px #31665f!important;span{color:#8ef2db!important;}svg{fill:#64beae!important;}}
+    &.add span {font-size:18px!important; padding:0 9px!important;}
+  }
+}
