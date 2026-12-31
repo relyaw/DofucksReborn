@@ -1,0 +1,32 @@
+.tabwrapper .creator-tab {
+  flex: none; margin-left: auto; position: sticky; right: 0;
+  background: #1c2939; border: 1px solid #385566; border-radius: 7px;
+  color: #9fe8da; font: 600 13px "Segoe UI", sans-serif; padding: 5px 13px; cursor: pointer;
+  &:hover, &[aria-pressed=true] {background: #1a3939; border-color: #60cbb4;}
+}
+.account-creator {
+  width: 100vw; height: calc(100vh - 40px); overflow: auto; box-sizing: border-box;
+  background: #0e1621; color: #edf4fc; font: 14px/1.5 "Segoe UI", sans-serif;
+  padding: 5vh 16px;
+  section {max-width: 540px; margin: auto; background: #162231; border: 1px solid #304255; border-radius: 15px; padding: clamp(16px, 4vw, 34px);}
+  header {display: flex; justify-content: space-between; color: #80e4ce; letter-spacing: 1px; font-size: 12px;}
+  h1 {font-size: 28px; margin: 12px 0 0;}
+  h2 {font-size: 17px; margin: 0;}
+  p {color: #b6c6d8; margin: 6px 0 18px;}
+  label {display: block; margin: 16px 0 6px; font-weight: 600;}
+  .ac-row {margin-bottom: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;}
+  input:not([type=checkbox]), button {border: 1px solid #395065; border-radius: 7px; padding: 10px; font: inherit; color: inherit;}
+  input:not([type=checkbox]) {background: #0d1723; width: 100%; box-sizing: border-box; flex: 1 1 215px;}
+  button {background: #25374b; cursor: pointer; font-weight: 600;}
+  button:disabled {opacity: .55; cursor: default;}
+  button:hover:not(:disabled) {filter: brightness(1.15);}
+  .primary {background: #75e1cb; color: #092622; border-color: transparent;}
+  hr {border: 0; border-top: 1px solid #304255; margin: 24px 0;}
+  [role=alert] {color: #ffae99;}
+}
+
+.account-creator {
+  .ac-profile {display: grid; gap: 12px; grid-template-columns: repeat(auto-fit,minmax(145px,1fr)); margin-bottom: 14px;}
+  .ac-profile label {margin: 0; min-width: 0;}
+  .ac-profile input {display: block; margin-top: 6px; color-scheme: dark; font-weight: 400;}
+}

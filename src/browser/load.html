@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Dofucks</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'self'">
+    <style type="text/css">
+    	body {
+    		background-color: #39394d;
+    		text-align: center;
+    		margin: 0;
+            min-height: 100vh;
+    		-webkit-touch-callout: none; /* iOS Safari */
+			-webkit-user-select: none; /* Safari */
+			 -khtml-user-select: none; /* Konqueror HTML */
+			   -moz-user-select: none; /* Firefox */
+			    -ms-user-select: none; /* Internet Explorer/Edge */
+			        user-select: none;
+    	}
+
+    	.progress {
+    		width: 500px;
+    		max-width: 90%;
+    		background-color: #fff;
+    		height: 20px;
+    		margin: auto;
+    	}
+
+    	#progress {
+    		background-color: #40a6d6;
+    		height: 20px;
+		    transition: width 1s;
+    	}
+
+        #text {
+            color: #fff;
+            padding: 10px 0;
+            font-family: calibri;
+        }
+
+        #logo img {
+            max-width: 100%;
+        }
+
+        #error {
+            color: #ffb4aa;
+            margin: 0 auto;
+            max-width: 560px;
+            padding: 10px 20px;
+            font-family: calibri;
+        }
+    </style>
+  </head>
+  <body>
+    <div id="logo">
+    	<img src="../assets/dofucks-large.png"/>
+    </div>
+    <div id="loading">
+    	<div id="text">Iniciando…</div>
+    	<div class="progress">
+    		<div id="progress" style="width: 0%"></div>
+    	</div>
+    </div>
+    <div id="error" role="alert"></div>
+    <div id="retry" hidden style="font:15px Calibri;color:#fff">Para volver a comprobar los archivos, pulsa Ctrl + Mayús + F5.</div>
+    <script src="load.js"></script>
+  </body>
+</html>

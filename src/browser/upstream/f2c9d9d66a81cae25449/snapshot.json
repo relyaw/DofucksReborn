@@ -1,0 +1,10 @@
+{
+  "origin": "https://dt-proxy-production-login.ankama-games.com",
+  "downloadedAt": "2026-12-15T15:47:28.150Z",
+  "sha256": {
+    "manifest.json": "4f953a9d2ea75b5af78426271f7712614181a1cd4eb36062371d42863bde0120",
+    "assetMap.json": "3300e51cc47195e4170ef727e7053bda0ace9d3296ce88527b070a06af47bd52",
+    "build/script.js": "cdff2dd1d020b63f802137cca7e4ace8c22bef9eba58f1c6c0ecc99d72c90652",
+    "build/styles-native.css": "7e578c86375d194150b3aaf82fdf546b8bb40477d3567b4244036f09065881dd"
+  }
+}
